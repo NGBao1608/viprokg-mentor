@@ -1,5 +1,9 @@
-numpy
+# torch: version recorded in the run configs of the paper (results/ranks/*/config.json).
+torch==2.11.0
+# numpy: version that produced the saved results (numpy 2 changes the last digit of some sums).
+numpy==1.26.4
+# The run configs do not record the versions of the packages below.
 scipy
-torch
 transformers
+# wordfreq is only needed to rebuild the frozen zipf tables (--build_zipf); the tables are shipped.
 wordfreq

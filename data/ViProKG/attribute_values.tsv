@@ -1,0 +1,49 @@
+value_id	relation	label	label_vi
+viprokg:value/P149/cham	http://www.wikidata.org/entity/P149	Cham	Chăm
+viprokg:value/P149/chinese	http://www.wikidata.org/entity/P149	Chinese	Hoa (Trung Hoa)
+viprokg:value/P149/khmer	http://www.wikidata.org/entity/P149	Khmer	Khmer
+viprokg:value/P149/french_colonial	http://www.wikidata.org/entity/P149	French colonial	Pháp thuộc
+viprokg:value/P149/traditional_vietnamese	http://www.wikidata.org/entity/P149	traditional Vietnamese	Việt truyền thống
+viprokg:value/P149/simple_vernacular	http://www.wikidata.org/entity/P149	simple vernacular	dân dụng đơn giản
+viprokg:value/P149/modern	http://www.wikidata.org/entity/P149	modern	hiện đại
+viprokg:value/P149/old_concrete_block	http://www.wikidata.org/entity/P149	old concrete block	khối bê tông kiểu cũ
+viprokg:value/P149/indochinese_architecture	http://www.wikidata.org/entity/P149	Indochinese architecture	kiến trúc Đông Dương
+viprokg:value/P186/concrete	http://www.wikidata.org/entity/P186	concrete	bê tông
+viprokg:value/P186/brick	http://www.wikidata.org/entity/P186	brick	gạch
+viprokg:value/P186/wood	http://www.wikidata.org/entity/P186	wood	gỗ
+viprokg:value/P186/mixed	http://www.wikidata.org/entity/P186	mixed	hỗn hợp
+viprokg:value/P186/roof_tile	http://www.wikidata.org/entity/P186	roof tile	ngói
+viprokg:value/P186/steel	http://www.wikidata.org/entity/P186	steel	thép
+viprokg:value/P186/stone	http://www.wikidata.org/entity/P186	stone	đá
+viprokg:value/urban_setting/wild_uninhabited	viprokg:relation/urban_setting	wild / uninhabited	hoang sơ/không có dân cư
+viprokg:value/urban_setting/suburban_town	viprokg:relation/urban_setting	suburban / town	ngoại ô/thị trấn
+viprokg:value/urban_setting/rural	viprokg:relation/urban_setting	rural	nông thôn
+viprokg:value/urban_setting/urban	viprokg:relation/urban_setting	urban	đô thị
+viprokg:value/surrounding_landscape/limestone_mountains	viprokg:relation/surrounding_landscape	limestone mountains	núi đá vôi
+viprokg:value/surrounding_landscape/dense_forest	viprokg:relation/surrounding_landscape	dense forest	rừng rậm
+viprokg:value/surrounding_landscape/coastal	viprokg:relation/surrounding_landscape	coastal	ven biển
+viprokg:value/surrounding_landscape/urban	viprokg:relation/surrounding_landscape	urban	đô thị
+viprokg:value/surrounding_landscape/earthen_hills	viprokg:relation/surrounding_landscape	earthen hills	đồi núi đất
+viprokg:value/surrounding_landscape/plain_rice_fields	viprokg:relation/surrounding_landscape	plain / rice fields	đồng bằng/ruộng
+viprokg:value/bridge_structure_type/cable_stayed	viprokg:relation/bridge_structure_type	cable-stayed	dây văng
+viprokg:value/bridge_structure_type/concrete_girder	viprokg:relation/bridge_structure_type	concrete girder	dầm bê tông
+viprokg:value/bridge_structure_type/steel_truss	viprokg:relation/bridge_structure_type	steel truss	giàn thép
+viprokg:value/bridge_structure_type/suspension	viprokg:relation/bridge_structure_type	suspension	treo
+viprokg:value/bridge_structure_type/arch	viprokg:relation/bridge_structure_type	arch	vòm
+viprokg:value/facility_style/french_colonial	viprokg:relation/facility_style	French colonial	Pháp thuộc
+viprokg:value/facility_style/modern_glass	viprokg:relation/facility_style	modern / glass	hiện đại/kính
+viprokg:value/facility_style/old_concrete_block	viprokg:relation/facility_style	old concrete block	khối bê tông kiểu cũ
+viprokg:value/facility_style/indochinese_architecture	viprokg:relation/facility_style	Indochinese architecture	kiến trúc Đông Dương
+viprokg:value/facility_style/traditional_vietnamese	viprokg:relation/facility_style	traditional Vietnamese	truyền thống Việt
+viprokg:value/station_style/french_colonial	viprokg:relation/station_style	French colonial	Pháp thuộc
+viprokg:value/station_style/simple_vernacular	viprokg:relation/station_style	simple vernacular	dân dụng đơn giản
+viprokg:value/station_style/modern	viprokg:relation/station_style	modern	hiện đại
+viprokg:value/station_style/indochinese_architecture	viprokg:relation/station_style	Indochinese architecture	kiến trúc Đông Dương
+viprokg:value/number_of_tracks/two_tracks	viprokg:relation/number_of_tracks	two tracks	hai đường ray
+viprokg:value/number_of_tracks/one_track	viprokg:relation/number_of_tracks	one track	một đường ray
+viprokg:value/number_of_tracks/three_or_more_tracks	viprokg:relation/number_of_tracks	three or more tracks	từ ba đường ray trở lên
+viprokg:value/photo_condition/old_slightly_worn	viprokg:relation/photo_condition	old, slightly worn	cũ, xuống cấp nhẹ
+viprokg:value/photo_condition/heavily_damaged_abandoned	viprokg:relation/photo_condition	heavily damaged / abandoned	hư hỏng nặng/bỏ hoang
+viprokg:value/photo_condition/newly_built_recently_restored	viprokg:relation/photo_condition	newly built / recently restored	mới xây/vừa trùng tu
+viprokg:value/photo_condition/in_use_good_condition	viprokg:relation/photo_condition	in use, good condition	đang sử dụng, còn tốt
+viprokg:value/photo_condition/under_construction_or_restoration	viprokg:relation/photo_condition	under construction or restoration	đang xây dựng hoặc đang trùng tu

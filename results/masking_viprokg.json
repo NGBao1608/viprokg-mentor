@@ -1,0 +1,13 @@
+{
+ "dataset": "ViProKG",
+ "drop_all": 10.782804679770841,
+ "drop_overlap": 17.42920756279373,
+ "drop_free": 8.464212983493798,
+ "ratio": 2.0591645787721453,
+ "ratio_threshold": 3.0,
+ "passed": false,
+ "pct_L_unmasked": 99.41853422168383,
+ "pct_L_masked": 99.32162325863113,
+ "n_name_match_unmasked": 11100,
+ "n_name_match_masked": 1209
+}
